@@ -1,0 +1,14 @@
+{
+  "name": "growth-desk",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "web-push": "3.6.7"
+  },
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "test": "node --test \"tests/*.test.mjs\" \"src/modules/*/tests/*.test.mjs\"",
+    "build:gym": "node scripts/build-public-gym.mjs",
+    "precache": "node scripts/gen-precache.mjs"
+  }
+}

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>成长台 IndexedDB 浏览器冒烟自检</title>
+  <link rel="stylesheet" href="../src/ui/styles.css" />
+</head>
+<body>
+  <div class="app-shell" style="padding: 20px 16px;">
+    <h1 style="font-size: 20px; margin: 0 0 12px;">IndexedDB 真实环境冒烟自检</h1>
+    <div id="result" class="gd-card">正在执行浏览器端 IndexedDB 测试…</div>
+  </div>
+
+  <script type="module">
+    import { openDB } from '../src/core/db.js';
+    import { STORE_NAMES } from '../src/core/schema.js';
+    import { exportBackup, importBackup } from '../src/core/backup.js';
+
+    const out = document.getElementById('result');
+    const logs = [];
+    function log(msg) {
+      logs.push(msg);
+      out.textContent = logs.join('\n');
+      out.style.whiteSpace = 'pre-wrap';
+    }
+
+    try {
+      const testDbName = 'growth-desk-smoke-test-db';
+      await new Promise((res) => {
+        const req = indexedDB.deleteDatabase(testDbName);
+        req.onsuccess = req.onerror = req.onblocked = () => res();
+      });
+
+      const db = await openDB({ dbName: testDbName, fresh: true });
+      if (db.isMemory) throw new Error('当前环境未能启用真实 IndexedDB');
+      log(`✓ 成功创建真实 IndexedDB，包含 ${STORE_NAMES.length} 张存储表`);
+
+      await db.put('meals', { id: 'smoke_m1', date: '2026-11-25', name: '鸡蛋', protein: 13, kcal: 140 });
+      await db.put('notes', { id: 'smoke_n1', content: '冒烟测试随手记', tag: '学到的' });
+
+      const byDate = await db.getByIndex('meals', 'date', '2026-11-25');
+      if (byDate.length !== 1 || byDate[0].protein !== 13) {
+        throw new Error('按索引查询 meals.date 结果不匹配');
+      }
+      log('✓ 写入与按索引读取正常');
+
+      const { json } = await exportBackup(db, { exportedAt: '2026-11-25T05:00:00.000Z' });
+      await db.clearAll();
+      if ((await db.count('meals')) !== 0) throw new Error('clearAll 清空未生效');
+
+      const restoreRes = await importBackup(db, json, { mode: 'replace' });
+      if (!restoreRes.ok || (await db.count('meals')) !== 1 || (await db.count('notes')) !== 1) {
+        throw new Error('导出 → 清空 → 导入恢复后数量不一致');
+      }
+      log('✓ 真实 IndexedDB 备份导出 → 清空 → 恢复往返一致');
+
+      db.close();
+      indexedDB.deleteDatabase(testDbName);
+      log('\n全部浏览器冒烟检查通过！');
+      out.dataset.smokeStatus = 'passed';
+    } catch (err) {
+      log(`\n✗ 冒烟检查失败：${err.message}`);
+      out.dataset.smokeStatus = 'failed';
+    }
+  </script>
+</body>
+</html>

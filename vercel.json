@@ -1,0 +1,7 @@
+{
+  "routes": [
+    { "src": "/gym", "status": 308, "headers": { "Location": "/gym/" } },
+    { "handle": "filesystem" },
+    { "src": "/gym(?:/[^.]*)?/?", "dest": "/gym/index.html" }
+  ]
+}

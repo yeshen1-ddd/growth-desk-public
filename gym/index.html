@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta name="growth-desk-build" content="public">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<script>
+  // Set direction before first paint so an Arabic profile never flashes as LTR.
+  // The app re-applies this on every language change (lib/i18n.js setLang).
+  // i18n-core RTL_LANGS is the runtime source of truth — keep this list in sync.
+  try {
+    var s = JSON.parse(localStorage.getItem('gym_state_v1') || '{}');
+    var l = s.lang || 'zh';
+    // 首帧前按上游规则解析主题：未设置 = dark，system 跟随系统。
+    var gdTheme = s.theme || 'dark';
+    document.documentElement.dataset.theme = (gdTheme === 'light' || gdTheme === 'dark') ? gdTheme :
+      (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    document.documentElement.lang = l; /*gd-theme-init*/
+    document.documentElement.dir = l === 'ar' ? 'rtl' : 'ltr';
+  } catch (e) {}
+</script>
+<style>html{background:#000}html[data-theme="light"]{background:#f2f2f7}@media(prefers-reduced-motion:no-preference){@view-transition{navigation:auto}::view-transition-group(root){animation-duration:120ms}}</style><title>openGym</title>
+<meta name="description" content="Personal gym & body weight tracker">
+<meta name="theme-color" content="#0c0e12">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="openGym">
+<!-- use-credentials: browsers fetch the manifest without cookies, even same-origin; behind an auth
+     proxy (Authelia, Cloudflare Access, Teleport…) that fetch is a login redirect and the Home Screen
+     icon comes out generic. iOS 26 reads the icon from the manifest, so this is where it shows. -->
+<link rel="manifest" href="manifest.json" crossorigin="use-credentials">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" type="image/png" href="icon-180.png">
+  <script type="module" crossorigin src="./assets/index-wC6TExSd.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-QTnfLwEv.js">
+  <link rel="modulepreload" crossorigin href="./assets/preload-helper-HclGiUj8.js">
+  <link rel="modulepreload" crossorigin href="./assets/exercises-CA4xEcd1.js">
+  <link rel="modulepreload" crossorigin href="./assets/history-DlxRREdp.js">
+  <link rel="modulepreload" crossorigin href="./assets/units-n52ymgI5.js">
+  <link rel="modulepreload" crossorigin href="./assets/mobile-BlrdH1y5.js">
+  <link rel="modulepreload" crossorigin href="./assets/media-refs-CBisMdU5.js">
+  <link rel="modulepreload" crossorigin href="./assets/media-store-fs-D3FqQWlM.js">
+  <link rel="stylesheet" crossorigin href="./assets/index-DLA3_Ake.css">
+</head>
+<body>
+<a id="gd-back" data-v="2" href="/#/today" aria-label="返回成长台今日" style="position:relative;z-index:1;display:flex;align-items:center;width:max-content;min-height:44px;margin:env(safe-area-inset-top, 0px) 0 calc(-1 * env(safe-area-inset-top, 0px));padding:0 16px 0 calc(16px + env(safe-area-inset-left, 0px));color:var(--label, #fff);font:600 15px/1 -apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif;text-decoration:none;-webkit-tap-highlight-color:transparent"><span style="display:inline-flex;align-items:center;gap:2px;height:36px;padding:0 14px 0 8px;border-radius:18px;background:var(--surface, #1c1c1e)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 6l-6 6 6 6"/></svg>成长台</span></a>
+<div id="root"></div>
+</body>
+</html>

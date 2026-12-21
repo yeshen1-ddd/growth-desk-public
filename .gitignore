@@ -1,0 +1,15 @@
+.vercel
+node_modules/
+.npm-local/
+.env*
+.vercel/
+**/dist/
+*.log
+*.local
+*.pem
+*.key
+*.p12
+**/verify/
+*backup*.json
+!tests/fixtures/*.json
+.DS_Store

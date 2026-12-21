@@ -1,0 +1,56 @@
+[
+  {
+    "name": "示例公司甲",
+    "sector": "软件",
+    "district": "示例地区",
+    "techStack": "Java",
+    "match": "中",
+    "matchReason": "用于演示批量导入与去重",
+    "channels": [
+      "官网"
+    ],
+    "sources": [
+      {
+        "title": "示例",
+        "url": "https://example.org/jobs/0",
+        "date": "2025-01-01"
+      }
+    ]
+  },
+  {
+    "name": "示例公司乙",
+    "sector": "软件",
+    "district": "示例地区",
+    "techStack": "Python",
+    "match": "中",
+    "matchReason": "用于演示批量导入与去重",
+    "channels": [
+      "官网"
+    ],
+    "sources": [
+      {
+        "title": "示例",
+        "url": "https://example.org/jobs/1",
+        "date": "2025-01-01"
+      }
+    ]
+  },
+  {
+    "name": "示例公司丙",
+    "sector": "软件",
+    "district": "示例地区",
+    "techStack": "JavaScript",
+    "match": "中",
+    "matchReason": "用于演示批量导入与去重",
+    "channels": [
+      "官网"
+    ],
+    "sources": [
+      {
+        "title": "示例",
+        "url": "https://example.org/jobs/2",
+        "date": "2025-01-01"
+      }
+    ]
+  }
+]

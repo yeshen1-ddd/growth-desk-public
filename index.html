@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="成长台" />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="theme-color" content="#f2efe9" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)" />
+  <style>html{background:#f2efe9}html[data-scheme="dark"]{background:#000}@media(prefers-reduced-motion:no-preference){@view-transition{navigation:auto}::view-transition-group(root){animation-duration:120ms}}</style>
+  <title>成长台</title>
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./icons/icon-180.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png" />
+  <script>
+    // 首帧前解析主题：data-theme 记录偏好（system / light / dark），data-scheme 记录实际生效的深浅色
+    (function () {
+      var mode = 'system';
+      try {
+        var t = localStorage.getItem('gd-theme');
+        if (t === 'dark' || t === 'light' || t === 'system') mode = t;
+      } catch (e) {}
+      var dark = mode === 'dark';
+      if (mode === 'system') {
+        try { dark = window.matchMedia('(prefers-color-scheme: dark)').matches; } catch (e) {}
+      }
+      document.documentElement.setAttribute('data-theme', mode);
+      document.documentElement.setAttribute('data-scheme', dark ? 'dark' : 'light');
+    })();
+  </script>
+  <link rel="stylesheet" href="./src/ui/styles.css" />
+</head>
+<body>
+  <div id="app-shell" class="app-shell">
+    <header class="app-header">
+      <div class="app-header-inner">
+        <div id="header-left" class="app-header-slot"></div>
+        <h1 id="header-title" class="app-header-title">今日</h1>
+        <div id="header-right" class="app-header-slot is-right"></div>
+      </div>
+    </header>
+
+    <main id="app-main" class="app-main" aria-live="polite"></main>
+
+    <nav class="app-tabbar" aria-label="主导航">
+      <div id="app-tabbar-inner" class="app-tabbar-inner"></div>
+    </nav>
+  </div>
+
+  <script type="module" src="./src/app.js"></script>
+</body>
+</html>

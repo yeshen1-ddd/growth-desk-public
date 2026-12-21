@@ -1,0 +1,73 @@
+{
+  "type": "growth-desk-plan-pack",
+  "version": "2032-03-01",
+  "source": "格式演示",
+  "period": {
+    "start": "2032-03-01",
+    "end": "2032-03-14"
+  },
+  "targets": {
+    "proteinG": [
+      65,
+      87
+    ],
+    "kcal": 1888,
+    "stepsMin": 4321,
+    "weightWeeklyChangeKg": [
+      -0.3,
+      0.2
+    ],
+    "weighDaily": false
+  },
+  "sleepRamp": [
+    {
+      "from": "2032-03-01",
+      "to": "2032-03-04",
+      "bed": "23:30",
+      "wake": "07:45"
+    },
+    {
+      "from": "2032-03-05",
+      "to": "2032-03-14",
+      "bed": "23:05",
+      "wake": "07:10"
+    }
+  ],
+  "training": {
+    "plan": "示例安排",
+    "defaultWeek": {
+      "mon": "D1",
+      "tue": "rest",
+      "wed": "D2",
+      "thu": "rest",
+      "fri": "D3",
+      "sat": "rest",
+      "sun": "rest"
+    },
+    "overrides": [
+      {
+        "date": "2032-03-04",
+        "day": "D5",
+        "note": "短练习"
+      }
+    ],
+    "rules": [
+      "按需休息"
+    ]
+  },
+  "diet": {
+    "rules": [
+      "午餐搭配时蔬"
+    ]
+  },
+  "milestones": [
+    {
+      "date": "2032-03-10",
+      "title": "检查示例计划"
+    }
+  ],
+  "focus": [
+    "安排一顿午餐",
+    "记录散步"
+  ]
+}

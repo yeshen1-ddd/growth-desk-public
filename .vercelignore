@@ -1,0 +1,10 @@
+tests
+scripts
+verify
+*.md
+.npm-local/
+.env*
+gym-src/
+docs/
+**/node_modules/
+**/*.test.mjs

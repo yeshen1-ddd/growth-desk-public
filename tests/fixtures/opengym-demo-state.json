@@ -1,0 +1,450 @@
+{
+ "unit": "kg",
+ "lang": "zh",
+ "targetW": 77,
+ "weekStart": 1,
+ "routines": [
+  {
+   "id": "mx7azb7rywhhq",
+   "name": "Push Day",
+   "ex": [
+    {
+     "id": "0025",
+     "sets": 4,
+     "reps": 8
+    }
+   ]
+  },
+  {
+   "id": "mx7azb7rlnktn",
+   "name": "Pull Day",
+   "ex": [
+    {
+     "id": "2330",
+     "sets": 4,
+     "reps": 10
+    }
+   ]
+  },
+  {
+   "id": "mx7azb7racte2",
+   "name": "Leg Day",
+   "ex": [
+    {
+     "id": "0043",
+     "sets": 4,
+     "reps": 8
+    }
+   ]
+  },
+  {
+   "id": "strong-routine-current-d1",
+   "name": "D1 胸侧肩三头",
+   "ex": [
+    {
+     "id": "strong:current-d1-x01",
+     "sets": 3,
+     "reps": 10
+    }
+   ]
+  },
+  {
+   "id": "strong-routine-current-d2",
+   "name": "D2 背后束二头",
+   "ex": [
+    {
+     "id": "strong:current-d2-x01",
+     "sets": 3,
+     "reps": 10
+    }
+   ]
+  },
+  {
+   "id": "strong-routine-current-d3",
+   "name": "D3 上肢胸背",
+   "ex": [
+    {
+     "id": "strong:current-d3-x01",
+     "sets": 3,
+     "reps": 12
+    }
+   ]
+  },
+  {
+   "id": "strong-routine-current-d4",
+   "name": "D4 腿核心",
+   "ex": [
+    {
+     "id": "strong:current-d4-x01",
+     "sets": 3,
+     "reps": 10
+    }
+   ]
+  },
+  {
+   "id": "strong-routine-current-d5",
+   "name": "D5 肩臂",
+   "ex": [
+    {
+     "id": "strong:current-d5-x01",
+     "sets": 3,
+     "reps": 10
+    }
+   ]
+  }
+ ],
+ "week": {
+  "1": [
+   "strong-routine-current-d1"
+  ],
+  "2": [
+   "strong-routine-current-d2"
+  ],
+  "4": [
+   "strong-routine-current-d3"
+  ],
+  "5": [
+   "strong-routine-current-d4"
+  ],
+  "6": [
+   "strong-routine-current-d5"
+  ]
+ },
+ "dayPlan": {
+  "2026-12-03": "mx7azb7racte2"
+ },
+ "queue": null,
+ "rotation": null,
+ "scheduleMode": null,
+ "workouts": [
+  {
+   "id": "mx7azb7s056w9",
+   "d": "2026-11-18",
+   "start": 1794997140000,
+   "end": 1794999900000,
+   "routineId": "mx7azb7rlnktn",
+   "name": "Pull Day",
+   "bw": 79.2,
+   "prs": [
+    "2330",
+    "0027",
+    "1323",
+    "0031"
+   ],
+   "vol": 7535,
+   "entries": [
+    {
+     "id": "2330",
+     "sets": [
+      {
+       "w": 62.5,
+       "r": 10,
+       "done": true,
+       "rir": 4
+      },
+      {
+       "w": 62.5,
+       "r": 10,
+       "done": true,
+       "rir": 3
+      },
+      {
+       "w": 62.5,
+       "r": 10,
+       "done": true,
+       "rir": 2
+      },
+      {
+       "w": 62.5,
+       "r": 10,
+       "done": true,
+       "rir": 1.5
+      }
+     ],
+     "topW": 62.5
+    }
+   ]
+  },
+  {
+   "id": "mx7azb7srs8tg",
+   "d": "2026-11-20",
+   "start": 1795170000000,
+   "end": 1795173420000,
+   "routineId": "mx7azb7racte2",
+   "name": "Leg Day",
+   "bw": 78.9,
+   "prs": [
+    "0043",
+    "0739",
+    "0605"
+   ],
+   "vol": 18420,
+   "entries": [
+    {
+     "id": "0043",
+     "sets": [
+      {
+       "w": 85,
+       "r": 8,
+       "done": true,
+       "rir": 4.5
+      },
+      {
+       "w": 85,
+       "r": 8,
+       "done": true,
+       "rir": 4.5
+      },
+      {
+       "w": 85,
+       "r": 8,
+       "done": true,
+       "rir": 3
+      },
+      {
+       "w": 85,
+       "r": 8,
+       "done": true,
+       "rir": 2.5
+      }
+     ],
+     "topW": 85
+    }
+   ]
+  },
+  {
+   "id": "mx7azb7sh6nhl",
+   "d": "2026-11-25",
+   "start": 1795601520000,
+   "end": 1795604580000,
+   "routineId": "mx7azb7rlnktn",
+   "name": "Pull Day",
+   "bw": 79,
+   "prs": [],
+   "vol": 7545,
+   "entries": [
+    {
+     "id": "2330",
+     "sets": [
+      {
+       "w": 62.5,
+       "r": 10,
+       "done": true,
+       "rir": 3
+      },
+      {
+       "w": 62.5,
+       "r": 10,
+       "done": true,
+       "rir": 2.5
+      },
+      {
+       "w": 62.5,
+       "r": 10,
+       "done": true,
+       "rir": 1.5
+      },
+      {
+       "w": 62.5,
+       "r": 10,
+       "done": true,
+       "rir": 1
+      }
+     ],
+     "topW": 62.5
+    }
+   ]
+  },
+  {
+   "id": "mx7azb7skfgwy",
+   "d": "2026-11-27",
+   "start": 1795775040000,
+   "end": 1795779180000,
+   "routineId": "mx7azb7racte2",
+   "name": "Leg Day",
+   "bw": 78.9,
+   "prs": [
+    "0043",
+    "0085",
+    "0739",
+    "0605"
+   ],
+   "vol": 18557.5,
+   "entries": [
+    {
+     "id": "0043",
+     "sets": [
+      {
+       "w": 87.5,
+       "r": 8,
+       "done": true,
+       "rir": 4
+      },
+      {
+       "w": 87.5,
+       "r": 8,
+       "done": true,
+       "rir": 3.5
+      },
+      {
+       "w": 87.5,
+       "r": 8,
+       "done": true,
+       "rir": 3
+      },
+      {
+       "w": 87.5,
+       "r": 8,
+       "done": true,
+       "rir": 2.5
+      }
+     ],
+     "topW": 87.5
+    }
+   ]
+  },
+  {
+   "id": "mx7azb7smn2pj",
+   "d": "2026-11-30",
+   "start": 1796033160000,
+   "end": 1796036280000,
+   "routineId": "mx7azb7rywhhq",
+   "name": "Push Day",
+   "bw": 78.4,
+   "prs": [
+    "0025",
+    "0241"
+   ],
+   "vol": 6197.5,
+   "entries": [
+    {
+     "id": "0025",
+     "sets": [
+      {
+       "w": 75,
+       "r": 8,
+       "done": true,
+       "rir": 2.5
+      },
+      {
+       "w": 75,
+       "r": 8,
+       "done": true,
+       "rir": 2
+      },
+      {
+       "w": 75,
+       "r": 8,
+       "done": true,
+       "rir": 2
+      },
+      {
+       "w": 75,
+       "r": 6,
+       "done": true
+      }
+     ],
+     "topW": 75
+    }
+   ]
+  },
+  {
+   "id": "mx7azb7skauy5",
+   "d": "2026-12-02",
+   "start": 1796206680000,
+   "end": 1796210340000,
+   "routineId": "mx7azb7rlnktn",
+   "name": "Pull Day",
+   "bw": 78.4,
+   "prs": [
+    "2330"
+   ],
+   "vol": 7520,
+   "entries": [
+    {
+     "id": "2330",
+     "sets": [
+      {
+       "w": 65,
+       "r": 10,
+       "done": true,
+       "rir": 2.5
+      },
+      {
+       "w": 65,
+       "r": 10,
+       "done": true,
+       "rir": 2
+      },
+      {
+       "w": 65,
+       "r": 10,
+       "done": true,
+       "rir": 2
+      },
+      {
+       "w": 65,
+       "r": 10,
+       "done": true
+      }
+     ],
+     "topW": 65
+    }
+   ]
+  }
+ ],
+ "bodyweight": [
+  {
+   "d": "2026-11-19",
+   "w": 78.9,
+   "t": 1795044600000
+  },
+  {
+   "d": "2026-11-23",
+   "w": 79,
+   "t": 1795390200000
+  },
+  {
+   "d": "2026-11-26",
+   "w": 78.9,
+   "t": 1795649400000
+  },
+  {
+   "d": "2026-11-30",
+   "w": 78.4,
+   "t": 1795995000000
+  },
+  {
+   "d": "2026-12-03",
+   "w": 78.4,
+   "t": 1796254200000
+  }
+ ],
+ "measurements": [
+  {
+   "d": "2026-11-22",
+   "t": 1795306200000,
+   "neck": 39.2,
+   "shoulders": 121,
+   "chest": 102,
+   "waist": 82.8,
+   "hips": 98.6,
+   "abdomen": null,
+   "upperArmLeft": 35.9,
+   "upperArmRight": 36.2,
+   "forearmLeft": 28.9,
+   "forearmRight": 29.2,
+   "wristLeft": null,
+   "wristRight": null,
+   "thighLeft": 58.5,
+   "thighRight": 58.9,
+   "calfLeft": 38.5,
+   "calfRight": 38.8,
+   "ankleLeft": null,
+   "ankleRight": null,
+   "bodyFat": 17.1,
+   "other": []
+  }
+ ],
+ "active": null
+}

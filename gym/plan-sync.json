@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "hash": "d65288e02e81ff6b7fd2c9c0cd7b53c6f445a12bee38f762cd17a7bead82cd7c",
+  "format": 2,
+  "opengym_plan": 1,
+  "sampleOnly": true,
+  "name": "示例周 · 两次训练",
+  "period": "示例周",
+  "notes": "仅用于演示排课和记录，不是个人训练建议。可在训练页编辑。",
+  "unit": "kg",
+  "routines": [
+    {
+      "id": "gd-r-A",
+      "name": "示例 A · 徒手深蹲",
+      "ex": [
+        {
+          "id": "3948",
+          "sets": 2,
+          "weight": 0,
+          "note": "徒手深蹲；RIR 示例；按自己的实际情况调整",
+          "mode": "reps",
+          "prog": "double",
+          "repsMin": 6,
+          "repsMax": 8,
+          "reps": 8
+        }
+      ]
+    },
+    {
+      "id": "gd-r-B",
+      "name": "示例 B · 俯卧撑",
+      "ex": [
+        {
+          "id": "0662",
+          "sets": 2,
+          "weight": 0,
+          "note": "俯卧撑；RIR 示例；按自己的实际情况调整",
+          "mode": "reps",
+          "prog": "double",
+          "repsMin": 6,
+          "repsMax": 8,
+          "reps": 8
+        }
+      ]
+    }
+  ],
+  "week": {
+    "0": [],
+    "1": [
+      "gd-r-A"
+    ],
+    "2": [],
+    "3": [],
+    "4": [
+      "gd-r-B"
+    ],
+    "5": [],
+    "6": []
+  },
+  "customEx": [],
+  "exceptions": {}
+}
